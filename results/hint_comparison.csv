@@ -1,0 +1,7 @@
+namespace_gib,main_sessions,ru_mib,op_target_pct,policy,ruh_count,waf,gc_copy_gib,gc_count
+64,32,256,7,No hint,1,1.655,169.7,1452
+64,32,256,3,No hint,1,2.783,461.7,2629
+64,32,256,7,Server Hint,2,1.629,162.8,1424
+64,32,256,3,Server Hint,2,2.542,399.3,2380
+64,32,256,7,Agent Hint,2,1.445,115.3,1234
+64,32,256,3,Agent Hint,2,2.041,269.6,1861
